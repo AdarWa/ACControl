@@ -1,0 +1,4 @@
+#define BROKER_USER "USER"
+#define BROKER_PASS "PASSWORD"
+#define WIFI_SSID "SSID"
+#define WIFI_PASSWORD "PASSWORD"
